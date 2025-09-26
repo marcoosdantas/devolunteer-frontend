@@ -1,0 +1,92 @@
+{
+  "navbar": {
+    "home": "devolunteer",
+    "opportunities": "Oportunidades",
+    "myDashboard": "Meu Painel",
+    "createOpportunity": "Criar Oportunidade",
+    "logout": "Sair",
+    "login": "Entrar",
+    "userType": "Tipo de Usuário",
+    "volunteer": "Voluntário",
+    "ngo": "ONG"
+  },
+  "loginPage": {
+    "welcomeBack": "Bem-vindo(a) de Volta",
+    "signInAccount": "Acesse sua conta",
+    "email": "Email",
+    "password": "Senha",
+    "login": "Entrar",
+    "pleaseWait": "Por favor, aguarde",
+    "testApiConnection": "Testar Conexão com API",
+    "noAccount": "Não tem uma conta?",
+    "registerHere": "Cadastre-se aqui",
+    "loginSuccess": "Login Realizado com Sucesso!",
+    "welcome": "Bem-vindo(a), {{userType}}!",
+    "loginFailed": "Falha no Login",
+    "invalidCredentials": "Credenciais inválidas ou erro de rede. Por favor, tente novamente."
+  },
+  "registerPage": {
+    "createAccount": "Criar Conta",
+    "signUpAccount": "Cadastre-se para uma nova conta",
+    "name": "Nome",
+    "email": "Email",
+    "password": "Senha",
+    "userType": "Tipo de Usuário",
+    "volunteer": "Voluntário",
+    "ngo": "ONG",
+    "register": "Cadastrar",
+    "registerSuccess": "Cadastro Realizado com Sucesso!",
+    "registerFailed": "Falha no Cadastro",
+    "alreadyHaveAccount": "Já tem uma conta?",
+    "loginHere": "Acesse aqui"
+  },
+  "opportunitiesPage": {
+    "exploreOpportunities": "Explorar Oportunidades",
+    "ngo": "ONG",
+    "noDescription": "Nenhuma descrição fornecida.",
+    "noSpecificTechnologies": "Nenhuma tecnologia específica listada",
+    "applyNow": "Candidatar-se Agora",
+    "applying": "Candidatando...",
+    "applied": "Candidatado",
+    "loginAsVolunteer": "Faça login como Voluntário para Candidatar-se",
+    "unauthorized": "Não Autorizado",
+    "mustBeVolunteer": "Você deve estar logado como VOLUNTÁRIO para se candidatar.",
+    "alreadyApplied": "Você já se candidatou para esta oportunidade.",
+    "applicationSent": "Candidatura Enviada!",
+    "applicationSuccess": "Sua candidatura foi enviada com sucesso.",
+    "applicationFailed": "Falha na Candidatura",
+    "applicationError": "Não foi possível enviar sua candidatura. Por favor, tente novamente.",
+    "error": "Erro",
+    "failedToLoad": "Falha ao carregar oportunidades ou suas candidaturas. Por favor, tente novamente mais tarde.",
+    "loadingOpportunities": "Carregando oportunidades...",
+    "noOpportunities": "Nenhuma oportunidade disponível no momento.",
+    "checkBackLater": "Volte mais tarde para novas oportunidades de voluntariado!"
+  },
+  "dashboardPage": {
+    "myOpportunities": "Minhas Oportunidades",
+    "createOpportunity": "Criar Nova Oportunidade",
+    "viewApplicants": "Ver Candidatos",
+    "noOpportunitiesCreated": "Nenhuma oportunidade criada ainda.",
+    "createFirstOpportunity": "Crie sua primeira oportunidade para começar!"
+  },
+  "createOpportunityPage": {
+    "createOpportunity": "Criar Nova Oportunidade",
+    "opportunityTitle": "Título da Oportunidade",
+    "description": "Descrição",
+    "technologies": "Tecnologias",
+    "commaSeparated": "Ex: React, Node.js, Figma (separado por vírgulas)",
+    "create": "Criar",
+    "creating": "Criando...",
+    "opportunityCreated": "Oportunidade Criada!",
+    "opportunitySuccess": "Sua oportunidade foi criada com sucesso.",
+    "failedToCreate": "Falha ao criar oportunidade. Por favor, tente novamente."
+  },
+  "applicantsViewPage": {
+    "applicantsFor": "Candidatos para",
+    "noApplicants": "Nenhum candidato ainda.",
+    "noApplicantsYetMessage": "Não há candidatos para esta oportunidade no momento."
+  },
+  "app": {
+    "pageNotFound": "404 - Página Não Encontrada"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "navbar": {
+    "home": "devolunteer",
+    "opportunities": "Opportunities",
+    "myDashboard": "My Dashboard",
+    "createOpportunity": "Create Opportunity",
+    "logout": "Logout",
+    "login": "Login",
+    "userType": "User Type",
+    "volunteer": "Volunteer",
+    "ngo": "NGO"
+  },
+  "loginPage": {
+    "welcomeBack": "Welcome Back",
+    "signInAccount": "Sign in to your account",
+    "email": "Email",
+    "password": "Password",
+    "login": "Login",
+    "pleaseWait": "Please wait",
+    "testApiConnection": "Test API Connection",
+    "noAccount": "Don't have an account?",
+    "registerHere": "Register here",
+    "loginSuccess": "Login Successful!",
+    "welcome": "Welcome, {{userType}}!",
+    "loginFailed": "Login Failed",
+    "invalidCredentials": "Invalid credentials or network error. Please try again."
+  },
+  "registerPage": {
+    "createAccount": "Create Account",
+    "signUpAccount": "Sign up for a new account",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "userType": "User Type",
+    "volunteer": "Volunteer",
+    "ngo": "NGO",
+    "register": "Register",
+    "registerSuccess": "Registration Successful!",
+    "registerFailed": "Registration Failed",
+    "alreadyHaveAccount": "Already have an account?",
+    "loginHere": "Login here"
+  },
+  "opportunitiesPage": {
+    "exploreOpportunities": "Explore Opportunities",
+    "ngo": "NGO",
+    "noDescription": "No description provided.",
+    "noSpecificTechnologies": "No specific technologies listed",
+    "applyNow": "Apply Now",
+    "applying": "Applying...",
+    "applied": "Applied",
+    "loginAsVolunteer": "Login as Volunteer to Apply",
+    "unauthorized": "Unauthorized",
+    "mustBeVolunteer": "You must be logged in as a VOLUNTEER to apply.",
+    "alreadyApplied": "You have already applied for this opportunity.",
+    "applicationSent": "Application Sent!",
+    "applicationSuccess": "Your application has been successfully submitted.",
+    "applicationFailed": "Application Failed",
+    "applicationError": "Could not submit your application. Please try again.",
+    "error": "Error",
+    "failedToLoad": "Failed to load opportunities or your applications. Please try again later.",
+    "loadingOpportunities": "Loading opportunities...",
+    "noOpportunities": "No opportunities available right now.",
+    "checkBackLater": "Check back later for new volunteer opportunities!"
+  },
+  "dashboardPage": {
+    "myOpportunities": "My Opportunities",
+    "createOpportunity": "Create New Opportunity",
+    "viewApplicants": "View Applicants",
+    "noOpportunitiesCreated": "No opportunities created yet.",
+    "createFirstOpportunity": "Create your first opportunity to get started!"
+  },
+  "createOpportunityPage": {
+    "createOpportunity": "Create New Opportunity",
+    "opportunityTitle": "Opportunity Title",
+    "description": "Description",
+    "technologies": "Technologies",
+    "commaSeparated": "e.g., React, Node.js, Figma (comma-separated)",
+    "create": "Create",
+    "creating": "Creating...",
+    "opportunityCreated": "Opportunity Created!",
+    "opportunitySuccess": "Your opportunity has been successfully created.",
+    "failedToCreate": "Failed to create opportunity. Please try again."
+  },
+  "applicantsViewPage": {
+    "applicantsFor": "Applicants for",
+    "noApplicants": "No applicants yet.",
+    "noApplicantsYetMessage": "There are no applicants for this opportunity at the moment."
+  },
+  "app": {
+    "pageNotFound": "404 - Page Not Found"
+  }
+}
